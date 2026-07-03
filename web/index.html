@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>cswap</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="assets/dino-wave.png" alt="" />
+        <div class="brand-text">
+          <span class="brand-title">Account Switcher</span>
+          <span class="brand-sub">cswap · claude code</span>
+        </div>
+      </div>
+      <button class="icon-btn" id="refreshBtn" title="Обновить">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="none">
+          <path d="M16 4v4h-4M4 16v-4h4M4.5 8a6 6 0 0 1 10.4-3.2L16 6M15.5 12a6 6 0 0 1-10.4 3.2L4 14"
+                stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </header>
+
+    <div class="status-line" id="statusLine">
+      <span class="status-dot"></span>
+      <span id="statusText">инициализация…</span>
+    </div>
+
+    <main id="accountsList" class="accounts">
+      <!-- карточки аккаунтов рендерятся из app.js -->
+    </main>
+
+    <div id="errorBox" class="error-box hidden">
+      <div class="error-title">ошибка</div>
+      <pre id="errorText"></pre>
+    </div>
+
+    <footer class="instances" id="instancesBox">
+      <!-- список запущенных VS Code сессий -->
+    </footer>
+
+  </div>
+
+  <!-- маскот выглядывает из угла -->
+  <img class="mascot-peek" src="assets/dino-peek.png" alt="" />
+
+  <!-- мягкое свечение позади маскота-приветствия -->
+  <div class="mascot-celebrate-glow" id="mascotGlow"></div>
+
+  <!-- маскот машет лапкой при успешном переключении аккаунта -->
+  <img class="mascot-celebrate" id="mascotCelebrate" src="assets/dino-wave.png" alt="" />
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="text/javascript" src="/eel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
